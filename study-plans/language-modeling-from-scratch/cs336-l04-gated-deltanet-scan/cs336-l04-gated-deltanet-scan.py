@@ -25,6 +25,7 @@ def gated_deltanet_scan(q: torch.Tensor, k: torch.Tensor, v: torch.Tensor, gamma
         # (b,k,k)
         beta_ = beta_float[:,position][:,None,None]
         state_a = gamma_float[:,position][:,None,None] * (I[None,...] - beta_*writes_kk[:,position]) # (b,k,k)
+        # don't use ('bkk,bkv'), use ('bkd,bkv') instead
         state = torch.einsum('bkd,bkv -> bdv',state_a,state) + beta_ * writes_kv[:,position]
         output = torch.einsum('bk,bkv -> bv',q_float[:,position],state)
         recurrent_output.append(output)
