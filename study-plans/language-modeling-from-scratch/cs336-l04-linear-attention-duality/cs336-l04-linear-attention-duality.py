@@ -21,7 +21,7 @@ def linear_attention_duality(q: torch.Tensor, k: torch.Tensor, v: torch.Tensor) 
         recurrent_steps.append(
             torch.einsum('bd,bdv -> bv',q_float[:,position],state)
         )
-        recurrent_output = torch.stack(recurrent_steps,dim=1)
+    recurrent_output = torch.stack(recurrent_steps,dim=1)
     return {
         "parallel_output": parallel_output.to(q.dtype),
         "recurrent_output": recurrent_output.to(q.dtype),
