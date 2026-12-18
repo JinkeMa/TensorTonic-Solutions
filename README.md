@@ -80,6 +80,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Online Softmax over Chunks |  | https://www.tensortonic.com/projects/flash-attention/flash-online-softmax |
 | Safe Softmax with Masked Rows |  | https://www.tensortonic.com/projects/flash-attention/flash-safe-softmax |
 | Tiled Attention Forward Pass |  | https://www.tensortonic.com/projects/flash-attention/flash-tiled-forward |
+| Sliding Window Causal Mask |  | https://www.tensortonic.com/projects/hybrid-attention/hybrid-sliding-window-mask |
 | Attend with a KV Cache |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-attention |
 | Measure TTFT, TPOT and Throughput |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-latency-metrics |
 | Plan One Continuous Batching Step |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-plan-batch-step |
