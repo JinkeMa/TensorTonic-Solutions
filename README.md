@@ -87,6 +87,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Plan One Continuous Batching Step |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-plan-batch-step |
 | Compute the Learning Target |  | https://www.tensortonic.com/projects/rl-environment/rl-env-learning-target |
 | Move an Agent on a Grid |  | https://www.tensortonic.com/projects/rl-environment/rl-env-move-agent |
+| Score a Path with a Safe Progress Bonus |  | https://www.tensortonic.com/projects/rl-environment/rl-env-progress-bonus |
 | Decide the Reward and Whether the Episode Ended |  | https://www.tensortonic.com/projects/rl-environment/rl-env-step-outcome |
 | Causal Self-Attention with a Mask |  | https://www.tensortonic.com/projects/tiny-gpt/gpt-causal-attention |
 | Scaled Dot-Product Attention | Implement scaled dot-product attention in PyTorch using query-key scores, softmax weights, and value aggregation. | https://www.tensortonic.com/research/transformer/transformers-attention |
