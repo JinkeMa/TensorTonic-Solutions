@@ -88,6 +88,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | The Clipped Surrogate Objective |  | https://www.tensortonic.com/projects/ppo-agent/ppo-clipped-surrogate |
 | Discounted Returns Across Episode Boundaries |  | https://www.tensortonic.com/projects/ppo-agent/ppo-discounted-returns |
 | Generalized Advantage Estimation |  | https://www.tensortonic.com/projects/ppo-agent/ppo-gae-advantages |
+| Approximate KL and Clip Fraction |  | https://www.tensortonic.com/projects/ppo-agent/ppo-kl-clip-fraction |
 | Compute the Learning Target |  | https://www.tensortonic.com/projects/rl-environment/rl-env-learning-target |
 | Move an Agent on a Grid |  | https://www.tensortonic.com/projects/rl-environment/rl-env-move-agent |
 | Score a Path with a Safe Progress Bonus |  | https://www.tensortonic.com/projects/rl-environment/rl-env-progress-bonus |
