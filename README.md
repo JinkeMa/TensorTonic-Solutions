@@ -85,6 +85,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Attend with a KV Cache |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-attention |
 | Measure TTFT, TPOT and Throughput |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-latency-metrics |
 | Plan One Continuous Batching Step |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-plan-batch-step |
+| The Clipped Surrogate Objective |  | https://www.tensortonic.com/projects/ppo-agent/ppo-clipped-surrogate |
 | Discounted Returns Across Episode Boundaries |  | https://www.tensortonic.com/projects/ppo-agent/ppo-discounted-returns |
 | Generalized Advantage Estimation |  | https://www.tensortonic.com/projects/ppo-agent/ppo-gae-advantages |
 | Compute the Learning Target |  | https://www.tensortonic.com/projects/rl-environment/rl-env-learning-target |
