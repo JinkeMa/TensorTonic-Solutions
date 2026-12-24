@@ -87,6 +87,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Plan One Continuous Batching Step |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-plan-batch-step |
 | The Clipped Surrogate Objective |  | https://www.tensortonic.com/projects/ppo-agent/ppo-clipped-surrogate |
 | Discounted Returns Across Episode Boundaries |  | https://www.tensortonic.com/projects/ppo-agent/ppo-discounted-returns |
+| The Complete PPO Minibatch Loss |  | https://www.tensortonic.com/projects/ppo-agent/ppo-full-loss |
 | Generalized Advantage Estimation |  | https://www.tensortonic.com/projects/ppo-agent/ppo-gae-advantages |
 | Approximate KL and Clip Fraction |  | https://www.tensortonic.com/projects/ppo-agent/ppo-kl-clip-fraction |
 | Compute the Learning Target |  | https://www.tensortonic.com/projects/rl-environment/rl-env-learning-target |
