@@ -81,6 +81,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Write the DPO Loss and Its Implicit Rewards](https://www.tensortonic.com/projects/dpo-alignment/dpo-loss-and-rewards?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Log Reward Accuracy and Margin](https://www.tensortonic.com/projects/dpo-alignment/dpo-reward-metrics?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Score a Reply with Its Log-Probability](https://www.tensortonic.com/projects/dpo-alignment/dpo-sequence-logprob?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Measure Drift with Per-Token KL Divergence](https://www.tensortonic.com/projects/dpo-alignment/dpo-token-kl?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Merge Two Partial Attention Results](https://www.tensortonic.com/projects/flash-attention/flash-merge-partials?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Online Softmax over Chunks](https://www.tensortonic.com/projects/flash-attention/flash-online-softmax?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Safe Softmax with Masked Rows](https://www.tensortonic.com/projects/flash-attention/flash-safe-softmax?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
