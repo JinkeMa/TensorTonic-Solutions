@@ -1,0 +1,3 @@
+## How to read the four numbers
+
+Healthy DPO training shows accuracy climbing toward 1 and the margin growing. The chosen and rejected rewards tell you how the margin was won. Often the rejected reward falls a lot while the chosen reward stays near 0 or even turns negative. That second case means the chosen replies are becoming less likely than they were under the reference, a known DPO behavior. It is not automatically a problem, but when it goes far it usually comes with drift away from the reference.
