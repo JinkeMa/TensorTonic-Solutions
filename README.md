@@ -77,6 +77,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Vector Addition](https://www.tensortonic.com/problems/vector-addition?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement bounds-checked pointwise vector addition in CUDA with one thread per output element. |
 | [Vector Subtraction](https://www.tensortonic.com/problems/vector-subtract?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement bounds-checked pointwise vector subtraction in CUDA with one thread per output element. |
 | [Turn Two Scores into a Preference Probability](https://www.tensortonic.com/projects/dpo-alignment/dpo-bradley-terry?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Write the DPO Loss and Its Implicit Rewards](https://www.tensortonic.com/projects/dpo-alignment/dpo-loss-and-rewards?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Score a Reply with Its Log-Probability](https://www.tensortonic.com/projects/dpo-alignment/dpo-sequence-logprob?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Merge Two Partial Attention Results](https://www.tensortonic.com/projects/flash-attention/flash-merge-partials?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Online Softmax over Chunks](https://www.tensortonic.com/projects/flash-attention/flash-online-softmax?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
