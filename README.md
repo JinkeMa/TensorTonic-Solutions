@@ -77,6 +77,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Vector Addition](https://www.tensortonic.com/problems/vector-addition?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement bounds-checked pointwise vector addition in CUDA with one thread per output element. |
 | [Vector Subtraction](https://www.tensortonic.com/problems/vector-subtract?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement bounds-checked pointwise vector subtraction in CUDA with one thread per output element. |
 | [Turn Two Scores into a Preference Probability](https://www.tensortonic.com/projects/dpo-alignment/dpo-bradley-terry?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Write the IPO Loss](https://www.tensortonic.com/projects/dpo-alignment/dpo-ipo-loss?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Write the DPO Loss and Its Implicit Rewards](https://www.tensortonic.com/projects/dpo-alignment/dpo-loss-and-rewards?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Log Reward Accuracy and Margin](https://www.tensortonic.com/projects/dpo-alignment/dpo-reward-metrics?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Score a Reply with Its Log-Probability](https://www.tensortonic.com/projects/dpo-alignment/dpo-sequence-logprob?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
